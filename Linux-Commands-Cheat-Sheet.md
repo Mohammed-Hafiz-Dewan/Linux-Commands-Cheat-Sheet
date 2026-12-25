@@ -1,3 +1,5 @@
+![Banner Linux Commands](
+
 # Linux Commands: Basic to Advanced
 
 A practical command reference for my Home Lab. Examples use Ubuntu, Debian, and Kali Linux (`apt`, `systemd`).
