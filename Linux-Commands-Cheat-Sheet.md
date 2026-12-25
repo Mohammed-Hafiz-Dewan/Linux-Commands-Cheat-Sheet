@@ -11,7 +11,6 @@ A practical command reference for my Home Lab. Examples use Ubuntu, Debian, and 
 - [Level 1: Basic](#level-1-basic)
 - [Level 2: Intermediate](#level-2-intermediate)
 - [Level 3: Advanced](#level-3-advanced)
-- [Practice Tasks](#practice-tasks)
 
 ---
 
