@@ -316,13 +316,3 @@ done
 chmod +x backup.sh
 ./backup.sh Documents
 ```
-
----
-
-## Practice Tasks
-
-- [ ] Create a user and give them sudo access
-- [ ] Set up SSH key login between two VMs
-- [ ] Configure UFW to allow only SSH and HTTP
-- [ ] Schedule a daily backup with cron
-- [ ] Find the error messages in the system logs
