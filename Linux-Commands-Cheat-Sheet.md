@@ -1,6 +1,6 @@
-![Banner Linux Commands](
+![Banner Linux Commands](screenshots/banner-linux-commands.png)
 
-# Linux Commands: Basic to Advanced
+<h1 align="center">Linux Commands: Basic to Advanced</h1>
 
 A practical command reference for my Home Lab. Examples use Ubuntu, Debian, and Kali Linux (`apt`, `systemd`).
 
